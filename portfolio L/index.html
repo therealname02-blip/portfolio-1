@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Portfolio | Your Name</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <!-- Skip link for accessibility -->
+  <a href="#main-content">Skip to main content</a>
+
+  <header>
+    <nav>
+      <h1>Lakshay Gupta</h1>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <section aria-label="Hero section">
+      <h2>Front-End Developer & Aspiring Data Scientist</h2>
+      <p>
+        I build clean, responsive web interfaces and love solving problems with
+        code and data. This one-page portfolio showcases my work, skills, and
+        how to get in touch with me.
+      </p>
+    </section>
+  </header>
+
+  <main id="main-content">
+    <!-- About Section -->
+    <section id="about">
+      <h2>About Me</h2>
+      <p>
+        Hi, I’m Lakshay Gupta. I enjoy turning ideas into real projects using HTML,
+        CSS, JavaScript, and basic data science tools. I’m currently learning
+        modern web development and sharpening my problem-solving skills.
+      </p>
+
+      <figure>
+        <img
+          src="./image/6afc5c43a5050054d7482202e3b75239.jpg"
+          alt="Professional headshot of Your Name smiling at the camera"
+          width="200"
+          height="200"
+        />
+        <figcaption>Hi, I’m Lakshay Gupta — welcome to my portfolio.</figcaption>
+      </figure>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects">
+      <h2>Projects</h2>
+
+      <!-- Option 1: Using article elements -->
+      <article>
+        <h3>Responsive Portfolio Website</h3>
+        <p>
+          A fully responsive, single-page portfolio built with semantic HTML5
+          and modern CSS layout techniques. Features a clean layout and internal
+          navigation.
+        </p>
+        <a href="https://example.com/portfolio" target="_blank" rel="noopener">
+          View Live Demo
+        </a>
+      </article>
+
+      <article>
+        <h3>JavaScript Console Quiz Game</h3>
+        <p>
+          A simple quiz application that runs in the browser console using
+          JavaScript. It loops through questions stored in an array and checks
+          user input.
+        </p>
+        <a href="https://github.com/your-username/js-console-quiz" target="_blank" rel="noopener">
+          View Source Code on GitHub
+        </a>
+      </article>
+
+      <article>
+        <h3>Rock–Paper–Scissors (Python)</h3>
+        <p>
+          A command-line Rock–Paper–Scissors game written in Python. Demonstrates
+          basic control flow, functions, and user input handling.
+        </p>
+        <a href="https://github.com/your-username/python-rps" target="_blank" rel="noopener">
+          View Source Code on GitHub
+        </a>
+      </article>
+
+      <!-- Option 2: You could also list them using <ul> instead of <article> -->
+      <!--
+      <ul>
+        <li>Project 1 ...</li>
+        <li>Project 2 ...</li>
+        <li>Project 3 ...</li>
+      </ul>
+      -->
+    </section>
+
+    <!-- Skills / Tools Table -->
+    <section id="skills">
+      <h2>Technical Skills & Tools</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Category</th>
+            <th>Skills / Tools</th>
+            <th>Experience Level</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Front-End</td>
+            <td>HTML5, CSS3, Responsive Design</td>
+            <td>Intermediate</td>
+          </tr>
+          <tr>
+            <td>Programming</td>
+            <td>JavaScript, Python</td>
+            <td>Intermediate</td>
+          </tr>
+          <tr>
+            <td>Data Tools</td>
+            <td>NumPy, Pandas (basic)</td>
+            <td>Beginner</td>
+          </tr>
+          <tr>
+            <td>Version Control</td>
+            <td>Git, GitHub</td>
+            <td>Intermediate</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+      <h2>Contact Me</h2>
+      <p>
+        Have a question, project idea, or collaboration in mind? Send me a
+        message using the form below.
+      </p>
+
+      <form
+        action="https://example.com/form-handler"
+        method="post"
+      >
+        <div>
+          <label for="name">Name</label><br />
+          <input
+            type="text"
+            id="name"
+            name="name"
+            required
+            placeholder="Enter your full name"
+          />
+        </div>
+
+        <div>
+          <label for="email">Email</label><br />
+          <input
+            type="email"
+            id="email"
+            name="email"
+            required
+            placeholder="Enter your email address"
+          />
+        </div>
+
+        <div>
+          <label for="message">Message</label><br />
+          <textarea
+            id="message"
+            name="message"
+            rows="5"
+            required
+            placeholder="Write your message here"
+          ></textarea>
+        </div>
+
+        <button type="submit">Send Message</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Your Name. All rights reserved.</p>
+    <p>
+      <a href="#top">Back to top</a>
+    </p>
+  </footer>
+</body>
+</html>
